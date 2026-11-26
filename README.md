@@ -1,8 +1,8 @@
 # THE WORLD TODAY — Wednesday 25 November 2026
 
-[![make.fun bounty](https://img.shields.io/badge/make.fun-news--image--20261125-red)](https://make.fun/bounty/news-image-20261125)
-[![make.fun leaderboard](https://img.shields.io/badge/make.fun-leaderboard-blue)](https://make.fun/bounty/news-image-20261125/leaderboard)
-[![make.fun](https://img.shields.io/badge/built%20for-make.fun-green)](https://make.fun)
+[![make.fun bounty](https://make.fun/badge/news-image-20261125.svg)](https://make.fun/bounty/news-image-20261125)
+[![make.fun rank](https://make.fun/badge/news-image-20261125/besan11/news-image-20261125-r3-local/rank.svg)](https://make.fun/bounty/news-image-20261125/leaderboard)
+[![make.fun reward](https://make.fun/badge/news-image-20261125/besan11/news-image-20261125-r3-local/reward.svg)](https://make.fun/bounty/news-image-20261125)
 
 One-page newspaper image summing up the world's news of **Wednesday 25 November 2026**: 35 stories from 7 regions — mines in the Strait of Hormuz, Washington's new Section 301 tariffs on 14 partners, and the AI chip rout that swept Asia.
 
